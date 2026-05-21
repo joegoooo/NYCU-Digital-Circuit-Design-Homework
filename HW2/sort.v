@@ -12,7 +12,7 @@ module sort#(parameter NUM_VALS = 8, WIDTH = 4)
         
         // sort the reg
         for(i = 0; i < NUM_VALS; i+=1) begin
-            #1; // delay for stimulation
+            #1;
             for(j = 1; j < NUM_VALS-i; j+=1) begin
                 {tmp[j-1], tmp[j]} = tmp[j-1] > tmp[j] ? {tmp[j-1], tmp[j]} : {tmp[j], tmp[j-1]};
             end
